@@ -1,0 +1,404 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:ics.py - http://git.io/lLljaA
+BEGIN:VEVENT
+DESCRIPTION:Tickets: https://www.ticketmaster.com/event/Z7r9jZ1A7Q8Pf
+LOCATION:Nationals Park\, South Capitol Street
+DTSTART:20260712T173500Z
+SUMMARY:Washington Nationals vs. New York Yankees
+UID:263d2096-aaa3-4e1f-b247-352f9e5145fd@263d.org
+URL:https://www.ticketmaster.com/event/Z7r9jZ1A7Q8Pf
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Tickets: https://www.ticketmaster.com/event/Z7r9jZ1A7Q8Jk
+LOCATION:Nationals Park\, South Capitol Street
+DTSTART:20260901T224500Z
+SUMMARY:Washington Nationals vs. Atlanta Braves
+UID:75ae3da8-9e07-4e51-9829-0d520a6b5d58@75ae.org
+URL:https://www.ticketmaster.com/event/Z7r9jZ1A7Q8Jk
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Tickets: https://www.ticketmaster.com/event/Z7r9jZ1A7Q80t
+LOCATION:Nationals Park\, South Capitol Street
+DTSTART:20260613T200500Z
+SUMMARY:Washington Nationals vs Seattle Mariners: Daylen Lile Bobblehead
+UID:a4307cd3-63b1-4cf6-b483-60e877dcd3f5@a430.org
+URL:https://www.ticketmaster.com/event/Z7r9jZ1A7Q80t
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Tickets: https://www.ticketmaster.com/louis-tomlinson-how-did-we-get-washington-district-of-columbia-07-07-2026/event/1500633E87A24D65
+LOCATION:The Anthem\, 901 Wharf St SW
+DTSTART:20260707T230000Z
+SUMMARY:Louis Tomlinson - How Did We Get Here? World Tour
+UID:c876c524-d6c7-46a3-aead-44bd433ac066@c876.org
+URL:https://www.ticketmaster.com/louis-tomlinson-how-did-we-get-washington-district-of-columbia-07-07-2026/event/1500633E87A24D65
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Tickets: https://www.ticketmaster.com/weezer-the-gathering-washington-district-of-columbia-10-02-2026/event/150064659BA28862
+LOCATION:Capital One Arena\, 601 F Street NW
+DTSTART:20261002T230000Z
+SUMMARY:WEEZER: The Gathering
+UID:89b22419-be76-4b86-b0f8-68fef41f1df0@89b2.org
+URL:https://www.ticketmaster.com/weezer-the-gathering-washington-district-of-columbia-10-02-2026/event/150064659BA28862
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Tickets: https://www.ticketmaster.com/event/Z7r9jZ1A7Q8P9
+LOCATION:Nationals Park\, South Capitol Street
+DTSTART:20260725T200500Z
+SUMMARY:Washington Nationals vs Arizona Diamondbacks: Harry Potter Day Tank Top
+UID:365705fd-2a49-4485-b5d4-de9aebac30ce@3657.org
+URL:https://www.ticketmaster.com/event/Z7r9jZ1A7Q8P9
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Tickets: https://www.ticketmaster.com/rush-fifty-something-washington-district-of-columbia-10-27-2026/event/150063551C7BC232
+LOCATION:Capital One Arena\, 601 F Street NW
+DTSTART:20261027T233000Z
+SUMMARY:RUSH: Fifty Something
+UID:c813d8b6-814e-4403-8107-36b7b59c9ac5@c813.org
+URL:https://www.ticketmaster.com/rush-fifty-something-washington-district-of-columbia-10-27-2026/event/150063551C7BC232
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Tickets: https://www.ticketmaster.com/kaleo-way-down-we-go-tour-washington-district-of-columbia-08-08-2026/event/1500642EDBBFB1E9
+LOCATION:The Anthem\, 901 Wharf St SW
+DTSTART:20260809T000000Z
+SUMMARY:KALEO - Way Down We Go Tour
+UID:d08e2234-a06f-4f80-ac4f-464a17563d5a@d08e.org
+URL:https://www.ticketmaster.com/kaleo-way-down-we-go-tour-washington-district-of-columbia-08-08-2026/event/1500642EDBBFB1E9
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Tickets: https://www.ticketmaster.com/doja-cat-tour-ma-vie-world-washington-district-of-columbia-11-21-2026/event/15006339E5D65BD6
+LOCATION:Capital One Arena\, 601 F Street NW
+DTSTART:20261122T003000Z
+SUMMARY:Doja Cat - Tour Ma Vie World Tour
+UID:2a32cb3d-2c18-47f3-bb5e-8d72d1530d34@2a32.org
+URL:https://www.ticketmaster.com/doja-cat-tour-ma-vie-world-washington-district-of-columbia-11-21-2026/event/15006339E5D65BD6
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Tickets: https://www.ticketmaster.com/two-door-cinema-club-tourist-history-washington-district-of-columbia-10-11-2026/event/15006459B632539A
+LOCATION:The Anthem\, 901 Wharf St SW
+DTSTART:20261012T000000Z
+SUMMARY:Two Door Cinema Club - Tourist History 15th Anniversary Tour
+UID:792e52b4-9357-44e0-8548-4b83eb9d72a7@792e.org
+URL:https://www.ticketmaster.com/two-door-cinema-club-tourist-history-washington-district-of-columbia-10-11-2026/event/15006459B632539A
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Tickets: https://www.ticketmaster.com/dermot-kennedy-the-weight-of-the-washington-district-of-columbia-09-21-2026/event/15006479D7BAB082
+LOCATION:The Anthem\, 901 Wharf St SW
+DTSTART:20260922T000000Z
+SUMMARY:Dermot Kennedy: The Weight of the Woods Tour
+UID:809a6415-3124-4bda-abd2-646b83a45022@809a.org
+URL:https://www.ticketmaster.com/dermot-kennedy-the-weight-of-the-washington-district-of-columbia-09-21-2026/event/15006479D7BAB082
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Tickets: https://www.ticketmaster.com/beck-ride-lonesome-tour-washington-district-of-columbia-10-25-2026/event/1500648EEB08DA76
+LOCATION:The Anthem\, 901 Wharf St SW
+DTSTART:20261025T233000Z
+SUMMARY:Beck - RIDE LONESOME TOUR
+UID:469910f7-ce5a-44ca-94da-1756dfc9b95e@4699.org
+URL:https://www.ticketmaster.com/beck-ride-lonesome-tour-washington-district-of-columbia-10-25-2026/event/1500648EEB08DA76
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Tickets: https://www.ticketmaster.com/marcus-king-band-darling-blue-tour-washington-district-of-columbia-06-03-2026/event/1500645BC03ECE2C
+LOCATION:The Anthem\, 901 Wharf St SW
+DTSTART:20260604T000000Z
+SUMMARY:Marcus King Band - Darling Blue Tour Pt. 2
+UID:60f5587b-3d3a-42dc-be89-42804c184a99@60f5.org
+URL:https://www.ticketmaster.com/marcus-king-band-darling-blue-tour-washington-district-of-columbia-06-03-2026/event/1500645BC03ECE2C
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Tickets: https://www.ticketmaster.com/dc-united-vs-columbus-crew-washington-district-of-columbia-09-09-2026/event/15006393C99AA1DE
+LOCATION:Audi Field\, 100 Potomac Ave. SW
+DTSTART:20260909T233000Z
+SUMMARY:D.C. United vs Columbus Crew
+UID:95e882d6-19a1-405c-a13f-015eae504703@95e8.org
+URL:https://www.ticketmaster.com/dc-united-vs-columbus-crew-washington-district-of-columbia-09-09-2026/event/15006393C99AA1DE
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Tickets: https://www.ticketmaster.com/johnny-blue-skies-the-dark-clouds-washington-district-of-columbia-10-18-2026/event/1500647B4E5C7E3A
+LOCATION:Capital One Arena\, 601 F Street NW
+DTSTART:20261019T000000Z
+SUMMARY:Johnny Blue Skies & the Dark Clouds - Mutiny for the Masses 2026 Tour
+UID:785ff937-8cb9-4eea-9911-bdc517de93bd@785f.org
+URL:https://www.ticketmaster.com/johnny-blue-skies-the-dark-clouds-washington-district-of-columbia-10-18-2026/event/1500647B4E5C7E3A
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Tickets: https://www.ticketmaster.com/event/Z7r9jZ1A7Q809
+LOCATION:Nationals Park\, South Capitol Street
+DTSTART:20260529T224500Z
+SUMMARY:Nationals vs. Padres - Taio Cruz Postgame Concert
+UID:c0c7c1fd-585f-438f-89b5-00c6dcacf6f3@c0c7.org
+URL:https://www.ticketmaster.com/event/Z7r9jZ1A7Q809
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Tickets: https://www.ticketmaster.com/zayn-the-konnakol-tour-washington-district-of-columbia-11-11-2026/event/15006435C5BFA265
+LOCATION:Capital One Arena\, 601 F Street NW
+DTSTART:20261112T010000Z
+SUMMARY:ZAYN: The Konnakol Tour
+UID:f1179245-e588-4298-8b15-b629b7a8a034@f117.org
+URL:https://www.ticketmaster.com/zayn-the-konnakol-tour-washington-district-of-columbia-11-11-2026/event/15006435C5BFA265
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Tickets: https://www.ticketmaster.com/event/Z7r9jZ1A7Q80Y
+LOCATION:Nationals Park\, South Capitol Street
+DTSTART:20260614T173500Z
+SUMMARY:Washington Nationals vs. Seattle Mariners
+UID:063c8b5f-6eba-429c-a3a8-aefe39bcc14e@063c.org
+URL:https://www.ticketmaster.com/event/Z7r9jZ1A7Q80Y
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Tickets: https://www.ticketmaster.com/monster-jam-washington-district-of-columbia-01-31-2027/event/150062EB9E862CE9
+LOCATION:Capital One Arena\, 601 F Street NW
+DTSTART:20270131T180000Z
+SUMMARY:Monster Jam
+UID:a1a7712f-15d1-4a91-8ec8-0724d309a44e@a1a7.org
+URL:https://www.ticketmaster.com/monster-jam-washington-district-of-columbia-01-31-2027/event/150062EB9E862CE9
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Tickets: https://www.ticketmaster.com/morrissey-washington-district-of-columbia-10-15-2026/event/15006495D5B09774
+LOCATION:The Anthem\, 901 Wharf St SW
+DTSTART:20261015T233000Z
+SUMMARY:Morrissey
+UID:e3c175ec-7bc4-4113-b8d1-3865d17c01e4@e3c1.org
+URL:https://www.ticketmaster.com/morrissey-washington-district-of-columbia-10-15-2026/event/15006495D5B09774
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Tickets: https://www.ticketmaster.com/social-distortion-washington-district-of-columbia-09-04-2026/event/15006452E2B559E9
+LOCATION:The Anthem\, 901 Wharf St SW
+DTSTART:20260904T233000Z
+SUMMARY:Social Distortion
+UID:40c5aa5e-fbeb-4588-9c57-8b568bea4394@40c5.org
+URL:https://www.ticketmaster.com/social-distortion-washington-district-of-columbia-09-04-2026/event/15006452E2B559E9
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Tickets: https://www.ticketmaster.com/event/Z7r9jZ1A7Q8Pz
+LOCATION:Nationals Park\, South Capitol Street
+DTSTART:20260827T170500Z
+SUMMARY:Washington Nationals vs. Colorado Rockies
+UID:e1078707-4738-4ea8-9180-6a19ff84cbba@e107.org
+URL:https://www.ticketmaster.com/event/Z7r9jZ1A7Q8Pz
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Tickets: https://www.ticketmaster.com/rush-fifty-something-washington-district-of-columbia-10-25-2026/event/15006350B9E88887
+LOCATION:Capital One Arena\, 601 F Street NW
+DTSTART:20261025T233000Z
+SUMMARY:RUSH: Fifty Something
+UID:2d18f0e7-633b-4923-b029-cd27a07164f7@2d18.org
+URL:https://www.ticketmaster.com/rush-fifty-something-washington-district-of-columbia-10-25-2026/event/15006350B9E88887
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Tickets: https://www.ticketmaster.com/hatsune-miku-expo-2026-north-america-washington-district-of-columbia-05-05-2026/event/15006356FCDAB062
+LOCATION:The Anthem\, 901 Wharf St SW
+DTSTART:20260506T000000Z
+SUMMARY:Hatsune Miku - EXPO 2026 North America
+UID:df28b3ae-dd52-4ac7-bc67-f68a8ff959a3@df28.org
+URL:https://www.ticketmaster.com/hatsune-miku-expo-2026-north-america-washington-district-of-columbia-05-05-2026/event/15006356FCDAB062
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Tickets: https://www.ticketmaster.com/sombr-you-are-the-reason-tour-washington-district-of-columbia-11-10-2026/event/15006481D02EB8E8
+LOCATION:Capital One Arena\, 601 F Street NW
+DTSTART:20261111T000000Z
+SUMMARY:SOMBR - You Are The Reason Tour
+UID:23cb9cbf-1bb5-4138-9540-8eb37b046e5b@23cb.org
+URL:https://www.ticketmaster.com/sombr-you-are-the-reason-tour-washington-district-of-columbia-11-10-2026/event/15006481D02EB8E8
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Tickets: https://www.ticketmaster.com/koe-wetzel-the-night-champion-world-washington-district-of-columbia-08-20-2026/event/15006454C25BEE2E
+LOCATION:The Anthem\, 901 Wharf St SW
+DTSTART:20260820T224500Z
+SUMMARY:Koe Wetzel: The Night Champion World Tour
+UID:84a8dd59-5dd9-431d-ae41-b851b22cdd48@84a8.org
+URL:https://www.ticketmaster.com/koe-wetzel-the-night-champion-world-washington-district-of-columbia-08-20-2026/event/15006454C25BEE2E
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Tickets: https://www.ticketmaster.com/monster-jam-washington-district-of-columbia-01-30-2027/event/150062EB9E822CDD
+LOCATION:Capital One Arena\, 601 F Street NW
+DTSTART:20270131T000000Z
+SUMMARY:Monster Jam
+UID:f8002f8a-3419-4586-aa23-bbdb7071a9e1@f800.org
+URL:https://www.ticketmaster.com/monster-jam-washington-district-of-columbia-01-30-2027/event/150062EB9E822CDD
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Tickets: https://www.ticketmaster.com/disney-descendants-zombies-camp-rock-worlds-washington-district-of-columbia-11-17-2026/event/15006461F93AF40D
+LOCATION:Capital One Arena\, 601 F Street NW
+DTSTART:20261118T000000Z
+SUMMARY:Disney Descendants\, ZOMBIES & Camp Rock: Worlds Collide Concert Tour
+UID:09ff8e01-74f6-463e-883b-15e30a937af6@09ff.org
+URL:https://www.ticketmaster.com/disney-descendants-zombies-camp-rock-worlds-washington-district-of-columbia-11-17-2026/event/15006461F93AF40D
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Tickets: https://www.ticketmaster.com/gorillaz-the-mountain-tour-washington-district-of-columbia-09-26-2026/event/15006429E074925B
+LOCATION:Capital One Arena\, 601 F Street NW
+DTSTART:20260926T230000Z
+SUMMARY:Gorillaz - The Mountain Tour
+UID:ae39c5e3-ad5e-4ad7-810d-f21b1c1fb342@ae39.org
+URL:https://www.ticketmaster.com/gorillaz-the-mountain-tour-washington-district-of-columbia-09-26-2026/event/15006429E074925B
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Tickets: https://www.ticketmaster.com/event/Z7r9jZ1A7Q80_
+LOCATION:Nationals Park\, South Capitol Street
+DTSTART:20260530T200500Z
+SUMMARY:Washington Nationals vs San Diego Padres: CJ Abrams Baseball Card Bobblehead
+UID:648c8b2b-ca42-4f23-b595-a932a1e7b82c@648c.org
+URL:https://www.ticketmaster.com/event/Z7r9jZ1A7Q80_
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Tickets: https://www.ticketmaster.com/event/Z7r9jZ1A7Q8Pg
+LOCATION:Nationals Park\, South Capitol Street
+DTSTART:20260825T224500Z
+SUMMARY:Washington Nationals vs. Colorado Rockies
+UID:ebfe53d2-910c-4ecf-aa86-8adbc944b34b@ebfe.org
+URL:https://www.ticketmaster.com/event/Z7r9jZ1A7Q8Pg
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Tickets: https://www.ticketmaster.com/howard-jones-things-can-only-get-washington-district-of-columbia-08-15-2026/event/15006482CE5DFB55
+LOCATION:The Anthem\, 901 Wharf St SW
+DTSTART:20260815T223000Z
+SUMMARY:Howard Jones: Things Can Only Get Better Tour
+UID:788492c2-3397-4ec0-b03b-6744af188736@7884.org
+URL:https://www.ticketmaster.com/howard-jones-things-can-only-get-washington-district-of-columbia-08-15-2026/event/15006482CE5DFB55
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Tickets: https://www.ticketmaster.com/event/Z7r9jZ1A7Q8Po
+LOCATION:Nationals Park\, South Capitol Street
+DTSTART:20260710T224500Z
+SUMMARY:Washington Nationals vs New York Yankees: Marvel's Captain America Bobblehead
+UID:622ade71-bc16-417b-98cf-12a109eb1465@622a.org
+URL:https://www.ticketmaster.com/event/Z7r9jZ1A7Q8Po
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Tickets: https://www.ticketmaster.com/event/Z7r9jZ1A7Q8PK
+LOCATION:Nationals Park\, South Capitol Street
+DTSTART:20260711T200500Z
+SUMMARY:Washington Nationals vs. New York Yankees
+UID:274e904b-307c-43c0-b7dd-f906cb626c03@274e.org
+URL:https://www.ticketmaster.com/event/Z7r9jZ1A7Q8PK
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Tickets: https://www.ticketmaster.com/event/Z7r9jZ1A7Q80-
+LOCATION:Nationals Park\, South Capitol Street
+DTSTART:20260531T173500Z
+SUMMARY:Washington Nationals vs San Diego Padres: Kids Racing Presidents Hat
+UID:c9859a8e-ddda-4dda-bc17-b1148fd9a02d@c985.org
+URL:https://www.ticketmaster.com/event/Z7r9jZ1A7Q80-
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Tickets: https://www.ticketmaster.com/aespa-live-tour-synk-complxity-in-washington-district-of-columbia-09-22-2026/event/150064929E006DC6
+LOCATION:Capital One Arena\, 601 F Street NW
+DTSTART:20260923T000000Z
+SUMMARY:aespa LIVE TOUR - SYNK : COMPLæXITY - in WASHINGTON
+UID:469c42b4-010e-4eef-b53f-20b740b0136f@469c.org
+URL:https://www.ticketmaster.com/aespa-live-tour-synk-complxity-in-washington-district-of-columbia-09-22-2026/event/150064929E006DC6
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Tickets: https://www.ticketmaster.com/event/Z7r9jZ1A7Q80E
+LOCATION:Nationals Park\, South Capitol Street
+DTSTART:20260612T224500Z
+SUMMARY:Washington Nationals vs. Seattle Mariners
+UID:a2753ca9-1208-48f9-a0b7-ac972d71dfa3@a275.org
+URL:https://www.ticketmaster.com/event/Z7r9jZ1A7Q80E
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Tickets: https://www.ticketmaster.com/monster-jam-washington-district-of-columbia-01-30-2027/event/150062EB9E7E2CD1
+LOCATION:Capital One Arena\, 601 F Street NW
+DTSTART:20270130T180000Z
+SUMMARY:Monster Jam
+UID:394c230b-daa2-4581-9cfa-7420d3bf3ffc@394c.org
+URL:https://www.ticketmaster.com/monster-jam-washington-district-of-columbia-01-30-2027/event/150062EB9E7E2CD1
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Tickets: https://www.ticketmaster.com/madison-beer-the-locket-tour-washington-district-of-columbia-07-06-2026/event/1500642CA94C6AA9
+LOCATION:The Anthem\, 901 Wharf St SW
+DTSTART:20260706T233000Z
+SUMMARY:Madison Beer: the locket tour
+UID:9bd196fa-465d-4333-9822-a084db0cb48c@9bd1.org
+URL:https://www.ticketmaster.com/madison-beer-the-locket-tour-washington-district-of-columbia-07-06-2026/event/1500642CA94C6AA9
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Tickets: https://www.ticketmaster.com/mystics-vs-chicago-sky-washington-district-of-columbia-09-24-2026/event/15006442ECCCA7E6
+LOCATION:Capital One Arena\, 601 F Street NW
+DTSTART:20260924T233000Z
+SUMMARY:Mystics vs. Chicago Sky
+UID:3654d876-330e-432c-91c3-0cdb733d93c7@3654.org
+URL:https://www.ticketmaster.com/mystics-vs-chicago-sky-washington-district-of-columbia-09-24-2026/event/15006442ECCCA7E6
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Tickets: https://www.ticketmaster.com/houndmouth-washington-district-of-columbia-08-07-2026/event/15006495C84F8803
+LOCATION:The Anthem\, 901 Wharf St SW
+DTSTART:20260808T000000Z
+SUMMARY:Houndmouth
+UID:d528d2b2-e74d-41ff-812e-e222696189dc@d528.org
+URL:https://www.ticketmaster.com/houndmouth-washington-district-of-columbia-08-07-2026/event/15006495C84F8803
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Tickets: https://www.ticketmaster.com/event/Z7r9jZ1A7Q8PV
+LOCATION:Nationals Park\, South Capitol Street
+DTSTART:20260824T224500Z
+SUMMARY:Washington Nationals vs. Colorado Rockies
+UID:e07aa1e9-621b-4e23-b5e5-57771d8d56da@e07a.org
+URL:https://www.ticketmaster.com/event/Z7r9jZ1A7Q8PV
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Tickets: https://www.ticketmaster.com/event/Z7r9jZ1A7Q8J6
+LOCATION:Nationals Park\, South Capitol Street
+DTSTART:20260902T170500Z
+SUMMARY:Washington Nationals vs. Atlanta Braves
+UID:1b15b821-923c-4398-bdfd-ecc08ac20179@1b15.org
+URL:https://www.ticketmaster.com/event/Z7r9jZ1A7Q8J6
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Tickets: https://www.ticketmaster.com/event/Z7r9jZ1A7Q8P_
+LOCATION:Nationals Park\, South Capitol Street
+DTSTART:20260726T173500Z
+SUMMARY:Washington Nationals vs Arizona Diamondbacks: Kids Plush Keychain
+UID:11a42d92-3beb-435f-9eb0-d37c8ba22b15@11a4.org
+URL:https://www.ticketmaster.com/event/Z7r9jZ1A7Q8P_
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Tickets: https://www.ticketmaster.com/jungle-world-tour-2026-washington-district-of-columbia-09-17-2026/event/15006472BA449C86
+LOCATION:The Anthem\, 901 Wharf St SW
+DTSTART:20260918T000000Z
+SUMMARY:JUNGLE - World Tour 2026
+UID:2118c088-5c38-4148-be09-e8b9cd7596d3@2118.org
+URL:https://www.ticketmaster.com/jungle-world-tour-2026-washington-district-of-columbia-09-17-2026/event/15006472BA449C86
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Tickets: https://www.ticketmaster.com/the-kid-laroi-a-perfect-world-washington-district-of-columbia-05-11-2026/event/1500644AB2B8AE88
+LOCATION:The Anthem\, 901 Wharf St SW
+DTSTART:20260512T000000Z
+SUMMARY:The Kid LAROI - A Perfect World Tour
+UID:0812aa7e-99ce-4619-8de7-30b2455f96da@0812.org
+URL:https://www.ticketmaster.com/the-kid-laroi-a-perfect-world-washington-district-of-columbia-05-11-2026/event/1500644AB2B8AE88
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Tickets: https://www.ticketmaster.com/teddy-swims-the-ugly-tour-washington-district-of-columbia-10-13-2026/event/1500648933FE5EC6
+LOCATION:Capital One Arena\, 601 F Street NW
+DTSTART:20261013T230000Z
+SUMMARY:Teddy Swims: The UGLY Tour
+UID:d954cacc-863c-409f-82fc-e56086ca5237@d954.org
+URL:https://www.ticketmaster.com/teddy-swims-the-ugly-tour-washington-district-of-columbia-10-13-2026/event/1500648933FE5EC6
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Tickets: https://www.ticketmaster.com/event/Z7r9jZ1A7Q8PM
+LOCATION:Nationals Park\, South Capitol Street
+DTSTART:20260826T224500Z
+SUMMARY:Washington Nationals vs. Colorado Rockies
+UID:c248bae1-4175-450b-bcc5-93254532f9f7@c248.org
+URL:https://www.ticketmaster.com/event/Z7r9jZ1A7Q8PM
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Tickets: https://www.ticketmaster.com/event/Z7r9jZ1A7Q8Pp
+LOCATION:Nationals Park\, South Capitol Street
+DTSTART:20260724T224500Z
+SUMMARY:Nationals vs. Diamondbacks - Jason Derulo Postgame Concert
+UID:4fd70742-074f-40f3-9457-34ffa7277cc1@4fd7.org
+URL:https://www.ticketmaster.com/event/Z7r9jZ1A7Q8Pp
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Tickets: https://www.ticketmaster.com/jack-white-live-2026-washington-district-of-columbia-07-10-2026/event/15006486851C33CF
+LOCATION:The Anthem\, 901 Wharf St SW
+DTSTART:20260711T000000Z
+SUMMARY:JACK WHITE LIVE 2026
+UID:c1922232-a793-48e4-afc9-26d4dc8ba58e@c192.org
+URL:https://www.ticketmaster.com/jack-white-live-2026-washington-district-of-columbia-07-10-2026/event/15006486851C33CF
+END:VEVENT
+END:VCALENDAR
